@@ -1,16 +1,4 @@
-## Hi there 👋
-
-<!--
-**Samyak137/Samyak137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...# 💫 About Me:
+# 💫 About Me:
 🔭 I’m currently working at Persistent Systems as a Data Engineer<br>🤝 I’ve expertise in C++, MERN Stack, Python, SQL, Databricks, PySpark<br>🌱 I’m currently learning Android Development with Kotlin<br>
 
 
@@ -31,6 +19,3 @@ Here are some ideas to get you started:
 [![](https://visitcount.itsvg.in/api?id=Samyak137&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
